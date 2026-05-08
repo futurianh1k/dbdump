@@ -1,0 +1,8 @@
+dump/
+*.csv
+*.sql
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
